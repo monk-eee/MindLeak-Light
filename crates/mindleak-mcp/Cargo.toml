@@ -18,7 +18,7 @@ anyhow.workspace = true
 axum.workspace = true
 clap.workspace = true
 dotenvy.workspace = true
-jsonc-parser = { version = "0.26", features = ["serde", "cst"] }
+jsonc-parser = { version = "0.34", features = ["serde", "cst"] }
 reqwest.workspace = true
 reqwest-mcp = { package = "reqwest", version = "0.13", default-features = false, features = ["rustls-no-provider"] }
 rmcp = { workspace = true, features = ["client", "transport-child-process", "transport-streamable-http-client-reqwest"] }
@@ -27,14 +27,14 @@ serde.workspace = true
 serde_json.workspace = true
 sha2 = "0.11"
 fs2 = "0.4"
-quick-xml = "0.41"
+quick-xml = "0.42"
 tar = "0.4"
 chrono = { version = "0.4", features = ["serde"] }
 tempfile = "3"
 tracing.workspace = true
 tracing-subscriber.workspace = true
 subtle.workspace = true
-toml = "0.8"
+toml = "1.2"
 tokio = { workspace = true, features = ["process", "fs", "io-util"] }
 tokio-util.workspace = true
 tower-http.workspace = true
@@ -45,7 +45,7 @@ libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
 dunce = "1"
-windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem", "Win32_Foundation", "Win32_Security_Authorization", "Win32_System_Threading", "Win32_System_SystemServices"] }
+windows-sys = { version = "0.101", features = ["Win32_Storage_FileSystem", "Win32_Foundation", "Win32_Security_Authorization", "Win32_System_Threading", "Win32_System_SystemServices"] }
 
 [dev-dependencies]
 async-trait.workspace = true
